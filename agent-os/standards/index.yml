@@ -1,0 +1,36 @@
+# Agent OS Standards Index
+
+cli:
+  backup-before-destructive-ops:
+    description: --backup copies vault to timestamped sibling dir, excluding session state
+  claude-md-collision-guard:
+    description: Never overwrite existing CLAUDE.md; fall back to CLAUDE.karpathy.md
+  dry-run-by-default:
+    description: Require --apply for all mutations; default mode previews only
+  graceful-llm-degradation:
+    description: Missing anthropic package or API key warns on stderr and continues
+
+global:
+  coupling-cohesion:
+    description: Needs description - run /index-standards
+  delegation:
+    description: Needs description - run /index-standards
+  dry:
+    description: Needs description - run /index-standards
+  gang-of-four:
+    description: Needs description - run /index-standards
+  hexagonal-architecture:
+    description: Needs description - run /index-standards
+  object-interaction:
+    description: Needs description - run /index-standards
+  progressive-enhancement:
+    description: Needs description - run /index-standards
+  simplicity:
+    description: Needs description - run /index-standards
+  solid:
+    description: Needs description - run /index-standards
+  tdd-workflow:
+    description: Needs description - run /index-standards
+  value-objects:
+    description: Needs description - run /index-standards
+
